@@ -1,0 +1,41 @@
+/* Custom overrides — imported AFTER nextra-theme-docs/style.css */
+
+/* FormulaBlock dark mode */
+html[class~='dark'] [data-formula-block],
+html.dark [style*='var(--nextra-bg'] {
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* PipelineFlow responsive — stack vertically on small screens */
+@media (max-width: 768px) {
+  [data-pipeline-flow] {
+    flex-direction: column !important;
+  }
+}
+
+/* Mermaid diagram centering */
+.mermaid {
+  display: flex;
+  justify-content: center;
+  margin: 1.5rem 0;
+}
+
+/* Smooth scroll for anchor links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Code block styling improvements */
+pre code {
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+/* Table styling — better readability */
+table {
+  font-size: 0.9rem;
+}
+
+table th {
+  white-space: nowrap;
+}
